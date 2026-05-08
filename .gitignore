@@ -1,0 +1,82 @@
+# ─── Android / Gradle ───────────────────────────────────────────────
+*.iml
+.gradle/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/.gitignore
+.DS_Store
+/build/
+app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ─── Kotlin ─────────────────────────────────────────────────────────
+.kotlin/
+
+# ─── Google / Firebase ──────────────────────────────────────────────
+# Keep google-services.json out of source control
+google-services.json
+# Keystore files — NEVER commit signing keys
+*.jks
+*.keystore
+
+# ─── API keys / secrets ─────────────────────────────────────────────
+secrets.properties
+api_keys.properties
+*.env
+.env.*
+
+# ─── Python (create_thesis.py artifacts) ────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+.venv/
+venv/
+env/
+
+# ─── LaTeX ──────────────────────────────────────────────────────────
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# ─── Large / generated PDFs (keep the paper PDF but skip logbook PDFs) ─
+# Uncomment the line below if you don't want to track any PDFs:
+# *.pdf
+
+# The merged logbook PDF is large — exclude it
+IT22578082_log_merged.pdf
+
+# ─── Windows ────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.lnk
+
+# ─── macOS ──────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ─── IDEs ────────────────────────────────────────────────────────────
+.vscode/
+*.swp
+*.swo
